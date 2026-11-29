@@ -1,0 +1,108 @@
+{
+ "id": "P18",
+ "month": "2026-12",
+ "slug": "one-ad-test-at-a-time",
+ "pill": "Ads & Content",
+ "date": "2026-12-02T16:00:00",
+ "slides": [
+  {
+   "type": "hook",
+   "label": "Ads & Content",
+   "title": "Test one ad idea at a time, and learn from the [[result]]."
+  },
+  {
+   "type": "statement",
+   "label": "The problem",
+   "title": "Change three things, learn [[nothing]]",
+   "body": "New image, new text, new audience. If results move, you cannot tell which change did it."
+  },
+  {
+   "type": "vs",
+   "title": "[[One]] change at a time",
+   "old": {
+    "tag": "Everything at once",
+    "mark": "•",
+    "lines": [
+     "Image, text, audience",
+     "No clear reason"
+    ]
+   },
+   "new": {
+    "tag": "One variable",
+    "mark": "✓",
+    "lines": [
+     "Same ad, one change",
+     "A result you can read"
+    ]
+   }
+  },
+  {
+   "type": "grid2",
+   "title": "The test [[card]]",
+   "items": [
+    {
+     "l": "A",
+     "h": "Hypothesis",
+     "p": "What do you expect?"
+    },
+    {
+     "l": "B",
+     "h": "Variable",
+     "p": "What do you change?"
+    },
+    {
+     "l": "C",
+     "h": "Metric",
+     "p": "What will you measure?"
+    },
+    {
+     "l": "D",
+     "h": "Window",
+     "p": "How long will it run?"
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "hyp": true,
+   "title": "Example: a [[test]] card",
+   "items": [
+    {
+     "h": "Hypothesis",
+     "p": "A photo in use gets more clicks."
+    },
+    {
+     "h": "Variable: the image only",
+     "p": "Text and audience stay the same."
+    },
+    {
+     "h": "Decision rule",
+     "p": "Keep the winner, test the text next."
+    }
+   ]
+  },
+  {
+   "type": "statement",
+   "label": "Decide first",
+   "title": "Write the decision [[rule]]",
+   "body": "Before the test starts, decide what result means keep, stop or run longer. It ends arguments with the numbers later."
+  },
+  {
+   "type": "check",
+   "label": "Before you launch",
+   "title": "Ready to [[test]]?",
+   "items": [
+    "One variable only?",
+    "Metric chosen first?",
+    "Window and budget set?",
+    "Decision rule written?"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Save this [[test card]].",
+   "body": "Test one idea. Learn one thing."
+  }
+ ],
+ "caption": "Test one ad idea at a time, and learn from the result. 🧪\n\nIf you change the image, the text and the audience together, you cannot tell which change moved the result. Change one thing and keep the rest the same.\n\nA simple test card: hypothesis (what you expect), variable (what you change), metric (what you measure), window (how long it runs), and a decision rule written before you start.\n\nThe decision rule matters most: it tells you in advance what counts as keep, stop or run longer.\n\nThe example in the carousel is hypothetical.\n\n💾 Save this test card for your next ad idea.\n\n#MetaAds #FacebookAds #InstagramAds #DigitalMarketing #AdTesting #MarketingStrategy #SmallBusinessLebanon #Ecommerce #SME #Nextragency\n\nNextragency. The Extra Step to Growth."
+}

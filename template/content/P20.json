@@ -1,0 +1,117 @@
+{
+ "id": "P20",
+ "month": "2026-12",
+ "slug": "markup-is-not-margin",
+ "pill": "Pricing & Management",
+ "date": "2026-12-04T16:00:00",
+ "slides": [
+  {
+   "type": "hook",
+   "label": "Pricing & Management",
+   "title": "A 30% markup is not a 30% [[margin]]."
+  },
+  {
+   "type": "statement",
+   "label": "Two words, two answers",
+   "title": "Markup and margin are [[different]]",
+   "body": "Markup is profit as a share of cost. Margin is profit as a share of price."
+  },
+  {
+   "type": "calc",
+   "hyp": true,
+   "title": "A 30% markup, [[checked]]",
+   "rows": [
+    [
+     "Product cost",
+     "$100"
+    ],
+    [
+     "Markup 30%",
+     "+$30"
+    ],
+    [
+     "Selling price",
+     "$130"
+    ],
+    [
+     "Gross profit",
+     "$30"
+    ],
+    [
+     "Gross margin",
+     "23%",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "numlist",
+   "title": "Two [[formulas]]",
+   "items": [
+    {
+     "h": "Markup",
+     "p": "Profit ÷ cost."
+    },
+    {
+     "h": "Margin",
+     "p": "Profit ÷ price."
+    },
+    {
+     "h": "Price for a margin",
+     "p": "Cost ÷ (1 − margin)."
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "hyp": true,
+   "title": "Aiming for a 30% [[margin]]",
+   "rows": [
+    [
+     "Product cost",
+     "$100"
+    ],
+    [
+     "Price (cost ÷ 0.70)",
+     "$142.86"
+    ],
+    [
+     "Gross profit",
+     "$42.86"
+    ],
+    [
+     "Gross margin",
+     "30%"
+    ],
+    [
+     "Markup needed",
+     "42.9%",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "statement",
+   "label": "Not the end",
+   "title": "Gross is not [[net]]",
+   "body": "Delivery, fees, ads and returns still come off the gross margin. Check what is left per order."
+  },
+  {
+   "type": "check",
+   "label": "Markup or margin?",
+   "title": "Check your [[price]]",
+   "items": [
+    "Which word do we use?",
+    "Is the unit cost up to date?",
+    "Are delivery and fees counted?",
+    "Is the price checked after discounts?"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Save this [[formula]].",
+   "body": "Price from the margin you need."
+  }
+ ],
+ "caption": "A 30% markup is not a 30% margin. 🧮\n\nMarkup is profit as a share of cost. Margin is profit as a share of price.\n\nSample: cost $100, add a 30% markup, price $130. Profit is $30, so the gross margin is 30 ÷ 130 = 23%.\n\nTo reach a 30% margin, price = cost ÷ (1 − 0.30) = $142.86. Profit is $42.86, which is a 42.9% markup.\n\nAnd gross margin is not net: delivery, fees, ads and returns still come off. All figures are samples.\n\nThe example in the carousel is hypothetical.\n\n💾 Save this formula for your next pricing decision.\n\n#Pricing #ProfitMargin #BusinessManagement #SmallBusiness #Ecommerce #BusinessGrowth #SmallBusinessLebanon #Lebanon #SME #Nextragency\n\nNextragency. The Extra Step to Growth."
+}

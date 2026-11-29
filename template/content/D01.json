@@ -1,0 +1,124 @@
+{
+ "id": "P01",
+ "month": "2026-12",
+ "slug": "bundle-is-a-pricing-decision",
+ "pill": "Pricing & Management",
+ "date": "2026-12-07T16:00:00",
+ "slides": [
+  {
+   "type": "hook",
+   "label": "Pricing & Management",
+   "title": "A bundle is a pricing decision, not only a [[discount]]."
+  },
+  {
+   "type": "statement",
+   "label": "Before you bundle",
+   "title": "A bundle gives something [[up]]",
+   "body": "Decide what you want back: bigger orders, less slow stock, or fewer deliveries."
+  },
+  {
+   "type": "cards",
+   "title": "Three jobs a [[bundle]] can do",
+   "items": [
+    {
+     "icon": "cart",
+     "h": "Bigger basket",
+     "p": "More items per order."
+    },
+    {
+     "icon": "box",
+     "h": "Move slow stock",
+     "p": "Pair it with a seller."
+    },
+    {
+     "icon": "clock",
+     "h": "Save effort",
+     "p": "One pack, one delivery."
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "hyp": true,
+   "title": "One bundle, [[checked]]",
+   "rows": [
+    [
+     "Items sold separately",
+     "$32"
+    ],
+    [
+     "Bundle price",
+     "$28"
+    ],
+    [
+     "Product cost of both",
+     "$14"
+    ],
+    [
+     "Bundle profit",
+     "$14"
+    ],
+    [
+     "Profit given up",
+     "$4",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "vs",
+   "title": "Discount only vs [[designed]] bundle",
+   "old": {
+    "tag": "Discount only",
+    "mark": "•",
+    "lines": [
+     "The price just drops",
+     "No clear goal"
+    ]
+   },
+   "new": {
+    "tag": "Designed bundle",
+    "mark": "✓",
+    "lines": [
+     "A clear job to do",
+     "Profit checked first"
+    ]
+   }
+  },
+  {
+   "type": "numlist",
+   "title": "Before you [[launch]]",
+   "items": [
+    {
+     "h": "Pick one goal"
+    },
+    {
+     "h": "Check the profit"
+    },
+    {
+     "h": "Keep it simple"
+    },
+    {
+     "h": "Review the result"
+    }
+   ]
+  },
+  {
+   "type": "check",
+   "label": "Ask first",
+   "title": "Is it worth the [[discount]]?",
+   "items": [
+    "What job does it do?",
+    "Is profit still positive?",
+    "Will customers understand it?",
+    "How will we judge it?"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Save this [[checklist]].",
+   "body": "Design the bundle. Then price it."
+  }
+ ],
+ "caption": "A bundle is a pricing decision, not only a discount. 🎁\n\nEvery bundle gives something up. Decide what you want back: bigger orders, less slow stock, or fewer deliveries.\n\nSample: two items sold separately total $32. Bundle price $28. Product cost of both is $14, so bundle profit is $14 instead of $18. You give up $4 per bundle, and it should earn that back some other way.\n\nPick one goal, check the profit after cost, delivery and fees, keep it simple, then review the result. All figures are samples.\n\nThe example in the carousel is hypothetical.\n\n💾 Save this checklist for your next bundle.\n\n#Pricing #Bundles #Ecommerce #BusinessManagement #ProfitMargin #OnlineStore #SmallBusinessLebanon #Lebanon #SME #Nextragency\n\nNextragency. The Extra Step to Growth."
+}

@@ -1,0 +1,106 @@
+{
+ "id": "P17",
+ "month": "2026-12",
+ "slug": "weekly-report-draft",
+ "pill": "Practical AI",
+ "date": "2026-12-01T16:00:00",
+ "slides": [
+  {
+   "type": "hook",
+   "label": "Practical AI",
+   "title": "Could your weekly report arrive with a [[draft]] summary?"
+  },
+  {
+   "type": "statement",
+   "label": "The weekly chore",
+   "title": "Reports take [[time]]",
+   "body": "Copying numbers, then writing what they mean. The first part is routine. The second part needs you."
+  },
+  {
+   "type": "numlist",
+   "title": "Five steps, one [[flow]]",
+   "items": [
+    {
+     "h": "Gather the numbers"
+    },
+    {
+     "h": "Check they are right"
+    },
+    {
+     "h": "AI writes a draft summary"
+    },
+    {
+     "h": "You read and correct it"
+    },
+    {
+     "h": "You decide what to do"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "What you can [[feed]] it",
+   "items": [
+    {
+     "icon": "cart",
+     "h": "Orders",
+     "p": "Counts and totals."
+    },
+    {
+     "icon": "coins",
+     "h": "Sales",
+     "p": "Revenue by week."
+    },
+    {
+     "icon": "chat",
+     "h": "Messages",
+     "p": "Common questions."
+    }
+   ]
+  },
+  {
+   "type": "vs",
+   "hyp": true,
+   "title": "Numbers only vs [[summary]]",
+   "old": {
+    "tag": "Numbers only",
+    "mark": "•",
+    "lines": [
+     "A page of figures",
+     "Nobody reads it"
+    ]
+   },
+   "new": {
+    "tag": "Numbers + draft",
+    "mark": "✓",
+    "lines": [
+     "Draft says what changed",
+     "You confirm and decide"
+    ]
+   }
+  },
+  {
+   "type": "statement",
+   "label": "Keep a human",
+   "title": "AI can [[misread]] numbers",
+   "body": "It may state a wrong total or a cause it cannot know. Check the figures before anyone acts on them."
+  },
+  {
+   "type": "check",
+   "label": "Before you try it",
+   "title": "Is it [[ready]]?",
+   "items": [
+    "Do we know the 5 numbers that matter?",
+    "Are they in one place?",
+    "Who reviews the draft?",
+    "What decision follows?"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Save this for your next [[report]].",
+   "body": "Start with one report and one reviewer."
+  }
+ ],
+ "caption": "Could your weekly report arrive with a draft summary? 📊\n\nMost weekly reports have two parts: copying the numbers, then writing what they mean. The first part is routine. AI can help draft the second, but a person must read it, check the figures and decide what to do.\n\nA simple flow: gather the numbers, check them, let AI write a draft summary, review and correct it, then decide.\n\nStart small: one report, one reviewer, five numbers that matter.\n\nThe example in the carousel is hypothetical.\n\n💾 Save this for the next time you build a report.\n\n#AIForBusiness #Automation #BusinessReporting #SmallBusinessLebanon #Lebanon #Productivity #BusinessOperations #SME #Workflow #Nextragency\n\nNextragency. The Extra Step to Growth."
+}

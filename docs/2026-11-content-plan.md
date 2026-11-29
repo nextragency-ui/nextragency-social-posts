@@ -24,10 +24,10 @@ Status key: LIVE = published; SCHEDULED = in Metricool; DRAFT = not yet produced
 | 14 | E-commerce | An abandoned cart is a question to investigate. | Check costs, delivery, trust, payment before discounting | Comment | SCHEDULED |
 | 15 | Pricing / management | Competitor research: learn the pattern, find your own angle. | Public offers, positioning, pricing structure, reviews | Save | SCHEDULED |
 | 16 | Nextragency / services | Better ads work harder when the rest of the business is ready. | Marketing joined to stock, store, follow-up, team | Contact | SCHEDULED |
-| 17 | AI / automation | Could your weekly report arrive with a draft summary? | Inputs, checks, AI draft, human review, decision | Save | DRAFT |
-| 18 | Ads / content | Test one ad idea at a time, and learn from the result. | Test card: hypothesis, variable, metric, window, decision rule | Save | DRAFT |
-| 19 | E-commerce | Out of stock on the winner. Cash tied up in the slow seller. | Stock review: demand, lead time, on-hand, cash (sample thresholds labelled) | Share | DRAFT |
-| 20 | Pricing / management | A 30% markup is not a 30% margin. | Markup vs gross margin, then other costs (hypothetical) | Save | DRAFT |
+| 17 | AI / automation | Could your weekly report arrive with a draft summary? | Inputs, checks, AI draft, human review, decision | Save | SCHEDULED (publishes Dec 2026, files 2026-12_P17) |
+| 18 | Ads / content | Test one ad idea at a time, and learn from the result. | Test card: hypothesis, variable, metric, window, decision rule | Save | SCHEDULED (publishes Dec 2026, files 2026-12_P18) |
+| 19 | E-commerce | Out of stock on the winner. Cash tied up in the slow seller. | Stock review: demand, lead time, on-hand, cash (sample thresholds labelled) | Share | SCHEDULED (publishes Dec 2026, files 2026-12_P19) |
+| 20 | Pricing / management | A 30% markup is not a 30% margin. | Markup vs gross margin, then other costs (hypothetical) | Save | SCHEDULED (publishes Dec 2026, files 2026-12_P20) |
 
 Pillar balance: 4 per pillar. Mix: 16 educational + 4 business/service.
 

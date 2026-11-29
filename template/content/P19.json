@@ -1,0 +1,133 @@
+{
+ "id": "P19",
+ "month": "2026-12",
+ "slug": "winner-out-of-stock",
+ "pill": "E-commerce",
+ "date": "2026-12-03T16:00:00",
+ "slides": [
+  {
+   "type": "hook",
+   "label": "E-commerce",
+   "title": "Out of stock on the [[winner]]. Cash tied up in the slow seller."
+  },
+  {
+   "type": "cards",
+   "title": "Two [[stock]] problems",
+   "items": [
+    {
+     "icon": "alert",
+     "h": "The winner runs out",
+     "p": "Sales stop, ads still run."
+    },
+    {
+     "icon": "coins",
+     "h": "The slow seller piles up",
+     "p": "Cash sits on the shelf."
+    },
+    {
+     "icon": "clock",
+     "h": "Restock is late",
+     "p": "Suppliers take time."
+    }
+   ]
+  },
+  {
+   "type": "grid2",
+   "title": "Four numbers per [[product]]",
+   "items": [
+    {
+     "l": "A",
+     "h": "Demand",
+     "p": "Units sold per week."
+    },
+    {
+     "l": "B",
+     "h": "Lead time",
+     "p": "Weeks from order to shelf."
+    },
+    {
+     "l": "C",
+     "h": "On hand",
+     "p": "Units in stock today."
+    },
+    {
+     "l": "D",
+     "h": "Cash",
+     "p": "Money tied up in stock."
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "hyp": true,
+   "title": "Weeks of stock [[left]]",
+   "rows": [
+    [
+     "Units on hand",
+     "40"
+    ],
+    [
+     "Sold per week",
+     "10"
+    ],
+    [
+     "Weeks of stock left",
+     "4"
+    ],
+    [
+     "Supplier lead time",
+     "3 weeks"
+    ],
+    [
+     "Reorder within",
+     "1 week",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "vs",
+   "hyp": true,
+   "title": "Fast seller vs slow [[seller]]",
+   "old": {
+    "tag": "Fast seller",
+    "mark": "•",
+    "lines": [
+     "10 sold a week",
+     "Reorder early"
+    ]
+   },
+   "new": {
+    "tag": "Slow seller",
+    "mark": "•",
+    "lines": [
+     "1 sold a week, 40 on hand",
+     "That is 40 weeks of stock"
+    ]
+   }
+  },
+  {
+   "type": "statement",
+   "label": "Sample numbers",
+   "title": "Set your own [[thresholds]]",
+   "body": "The numbers here are samples. Your lead time, cash and margins decide when to reorder. Start with your top five products."
+  },
+  {
+   "type": "check",
+   "label": "Weekly stock check",
+   "title": "Count before you [[run out]]",
+   "items": [
+    "Top sellers counted?",
+    "Lead time known?",
+    "Slow items flagged?",
+    "Reorder dates set?"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Share this with whoever counts your [[stock]].",
+   "body": "Know what to reorder."
+  }
+ ],
+ "caption": "Out of stock on the winner. Cash tied up in the slow seller. 📦\n\nBoth are stock problems, and both can be spotted with four numbers per product: demand (units sold per week), lead time (weeks from order to shelf), units on hand, and the cash tied up in them.\n\nSample: 40 units on hand and 10 sold per week is 4 weeks of stock. With a 3-week lead time, reorder within 1 week. A slow seller at 1 a week with 40 on hand is 40 weeks of stock.\n\nAll numbers are samples. Use your own lead times, cash and margins.\n\nThe example in the carousel is hypothetical.\n\n📤 Share this with whoever counts your stock.\n\n#Ecommerce #InventoryManagement #StockControl #Shopify #WooCommerce #OnlineStore #SmallBusinessLebanon #Lebanon #SME #Nextragency\n\nNextragency. The Extra Step to Growth."
+}
