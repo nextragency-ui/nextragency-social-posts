@@ -1,0 +1,96 @@
+{
+ "id": "X01",
+ "month": "2026-12",
+ "slug": "plan-january-campaign-now",
+ "pill": "Ads & Content",
+ "date": "2026-12-04T19:00:00",
+ "slides": [
+  {
+   "type": "hook",
+   "label": "Ads & Content",
+   "title": "[[Now]] is the time to plan your January campaign."
+  },
+  {
+   "type": "statement",
+   "label": "Start here",
+   "title": "One campaign, one [[goal]]",
+   "body": "Pick the one result that matters most in January: orders, enquiries or bookings. Add one clear offer. Everything else supports that."
+  },
+  {
+   "type": "numlist",
+   "title": "Four jobs [[before]] launch",
+   "items": [
+    {
+     "h": "Decide goal and offer"
+    },
+    {
+     "h": "Prepare store and stock"
+    },
+    {
+     "h": "Create posts and ads"
+    },
+    {
+     "h": "Test links, then launch"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Check the [[basics]] first",
+   "items": [
+    {
+     "icon": "cart",
+     "h": "Store",
+     "p": "Is the product page clear?"
+    },
+    {
+     "icon": "box",
+     "h": "Stock",
+     "p": "Can you handle a busy week?"
+    },
+    {
+     "icon": "chat",
+     "h": "Replies",
+     "p": "Who answers, and how fast?"
+    }
+   ]
+  },
+  {
+   "type": "vs",
+   "title": "Guess or [[plan]]?",
+   "old": {
+    "tag": "Launch on a feeling",
+    "mark": "•",
+    "lines": [
+     "No clear goal",
+     "Judge by mood"
+    ]
+   },
+   "new": {
+    "tag": "Launch on a plan",
+    "mark": "✓",
+    "lines": [
+     "Goal and offer set",
+     "Result checked on a date"
+    ]
+   }
+  },
+  {
+   "type": "check",
+   "label": "Before you launch",
+   "title": "Ready for [[January]]?",
+   "items": [
+    "Goal written in one line?",
+    "Offer clear at first glance?",
+    "Stock and replies ready?",
+    "Review date in the calendar?"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Save this [[checklist]].",
+   "body": "Plan it in December. Launch with confidence."
+  }
+ ],
+ "caption": "Plan your January campaign now, not on 1 January. 🗓️\n\nA campaign that starts with a plan is easier to run and easier to judge. Before you launch anything, work through four jobs:\n\n✔ Decide: one goal, one offer, one budget\n✔ Prepare: product page, stock and who answers messages\n✔ Create: posts, ads and visuals, written ahead of time\n✔ Test: check every link, then set a review date\n\nOne campaign with one goal beats five ideas started at once.\n\n💾 Save this checklist for your January plan.\n📤 Share it with whoever helps you run your business.\n\nNeed a second pair of eyes on your plan? Message us.\n\n#MarketingPlan #SmallBusinessLebanon #Lebanon #DigitalMarketing #SocialMediaMarketing #Ecommerce #CampaignPlanning #BusinessGrowth #SME #Nextragency\n\nNextragency. The Extra Step to Growth."
+}
