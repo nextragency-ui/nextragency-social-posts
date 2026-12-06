@@ -1,0 +1,116 @@
+{
+ "id": "P02",
+ "month": "2026-12",
+ "slug": "ai-drafts-first-reply",
+ "pill": "Practical AI",
+ "date": "2026-12-08T16:00:00",
+ "slides": [
+  {
+   "type": "hook",
+   "label": "Practical AI",
+   "title": "Let AI draft the first reply. A [[person]] sends it.",
+   "sub": "A simple way to answer new enquiries faster."
+  },
+  {
+   "type": "statement",
+   "label": "The problem",
+   "title": "Slow replies cost you [[enquiries]]",
+   "body": "A new enquiry waits while you are busy. Writing every answer from scratch takes time, and a late reply is easy to lose."
+  },
+  {
+   "type": "numlist",
+   "title": "A [[simple]] flow",
+   "items": [
+    {
+     "h": "Enquiry arrives",
+     "p": "A customer asks a question."
+    },
+    {
+     "h": "AI drafts a reply",
+     "p": "From your saved answers."
+    },
+    {
+     "h": "A person checks, sends",
+     "p": "Facts, price, tone."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Example: a [[stock]] question",
+   "items": [
+    {
+     "h": "Customer asks if it is in stock",
+     "p": "The enquiry comes in by message."
+    },
+    {
+     "h": "AI drafts from your notes",
+     "p": "It does not know your stock."
+    },
+    {
+     "h": "You check and send",
+     "p": "Nothing goes out unchecked."
+    }
+   ],
+   "hyp": true
+  },
+  {
+   "type": "vs",
+   "title": "What AI should not do [[alone]]",
+   "old": {
+    "tag": "AI can draft",
+    "mark": "✓",
+    "lines": [
+     "Greetings and thanks",
+     "Answers to common questions"
+    ]
+   },
+   "new": {
+    "tag": "A person decides",
+    "mark": "•",
+    "lines": [
+     "Prices and discounts",
+     "Complaints and refunds"
+    ]
+   }
+  },
+  {
+   "type": "cards",
+   "title": "Give every reply an [[owner]]",
+   "items": [
+    {
+     "icon": "clock",
+     "h": "Set a target",
+     "p": "A reply time you can keep."
+    },
+    {
+     "icon": "user",
+     "h": "Name one owner",
+     "p": "One person per enquiry."
+    },
+    {
+     "icon": "check",
+     "h": "Review weekly",
+     "p": "Fix drafts that missed."
+    }
+   ]
+  },
+  {
+   "type": "check",
+   "label": "Try it this week",
+   "title": "Set up your [[first]] draft",
+   "items": [
+    "List your five most common questions",
+    "Write one good answer for each",
+    "Ask AI to draft from those answers",
+    "Read every draft before sending"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Save this [[flow]].",
+   "body": "Use it when you set up your enquiry replies."
+  }
+ ],
+ "caption": "Let AI draft the first reply. A person sends it. ✉️\n\nA new enquiry should not wait until you have a free hour. AI can write a first draft from your own saved answers, so you only check and send.\n\nThe flow:\n✅ Enquiry arrives\n✅ AI drafts from your notes\n✅ A person checks facts, price and tone\n✅ A person sends it\n\nPrices, discounts, complaints and refunds stay with a person. Name one owner for every enquiry. The example in the carousel is hypothetical.\n\n💾 Save this flow for when you set up your enquiry replies.\n\n#PracticalAI #Automation #CustomerService #LeadHandling #OnlineStore #SmallBusinessLebanon #Lebanon #SME #WorkflowAutomation #Nextragency\n\nNextragency. The Extra Step to Growth."
+}

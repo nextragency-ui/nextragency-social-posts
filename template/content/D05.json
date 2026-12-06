@@ -1,0 +1,102 @@
+{
+ "id": "P05",
+ "month": "2026-12",
+ "slug": "what-is-an-sop",
+ "pill": "Nextragency",
+ "date": "2026-12-11T16:00:00",
+ "slides": [
+  {
+   "type": "hook",
+   "label": "Operations",
+   "title": "[[SOP]]: what is it, and why does it free the owner?"
+  },
+  {
+   "type": "statement",
+   "label": "In plain words",
+   "title": "A [[written]] way of doing a task",
+   "body": "SOP means standard operating procedure. It is a short, clear set of steps, so the task is done the same way by anyone on the team."
+  },
+  {
+   "type": "cards",
+   "title": "What goes in it",
+   "items": [
+    {
+     "icon": "check",
+     "h": "The steps",
+     "p": "In order, in plain words."
+    },
+    {
+     "icon": "user",
+     "h": "The owner",
+     "p": "Who is responsible for it."
+    },
+    {
+     "icon": "alert",
+     "h": "The exceptions",
+     "p": "What to do when it goes wrong."
+    }
+   ]
+  },
+  {
+   "type": "vs",
+   "title": "In your head, or on [[paper]]",
+   "old": {
+    "tag": "In your head",
+    "mark": "•",
+    "lines": [
+     "Only you know how",
+     "Questions come to you"
+    ]
+   },
+   "new": {
+    "tag": "On paper",
+    "mark": "✓",
+    "lines": [
+     "Anyone can follow it",
+     "Fewer questions for you"
+    ]
+   }
+  },
+  {
+   "type": "numlist",
+   "title": "A first SOP [[covers]]",
+   "items": [
+    {
+     "h": "One repeat task"
+    },
+    {
+     "h": "The real steps"
+    },
+    {
+     "h": "A test by someone else"
+    },
+    {
+     "h": "One short page"
+    }
+   ]
+  },
+  {
+   "type": "statement",
+   "label": "What we do",
+   "title": "SOPs are part of our [[service]]",
+   "body": "We document processes and team roles for small businesses, so the business depends less on the owner. We start by finding which process to write first."
+  },
+  {
+   "type": "check",
+   "label": "Is it time?",
+   "title": "Signs you [[need]] one",
+   "items": [
+    "You answer the same question daily",
+    "Only you can do certain tasks",
+    "The same mistakes repeat",
+    "New people take long to learn the job"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Need a first [[SOP]]?",
+   "body": "Message us about a free pre-audit."
+  }
+ ],
+ "caption": "What is an SOP, and why does it free the owner? 📋\n\nSOP means standard operating procedure: a short, clear set of steps for one task, written down so anyone on the team can follow it.\n\nWithout one, the knowledge stays in the owner's head and every question comes back to you. A first SOP can be one page about one repeat task, such as order handling, enquiry replies or refunds.\n\nDocumenting processes and team roles is part of what we do at Nextragency, so the business depends less on the owner.\n\n📩 Message us and ask about our free pre-audit.\n\n#SOP #BusinessOperations #Processes #SmallBusiness #BusinessGrowth #Management #SmallBusinessLebanon #Lebanon #SME #Nextragency\n\nNextragency. The Extra Step to Growth."
+}

@@ -1,0 +1,124 @@
+{
+ "id": "P06",
+ "month": "2026-12",
+ "slug": "five-numbers-weekly-report",
+ "pill": "Pricing & Management",
+ "date": "2026-12-14T16:00:00",
+ "slides": [
+  {
+   "type": "hook",
+   "label": "Pricing & Management",
+   "title": "Five numbers for a one-page [[weekly]] report."
+  },
+  {
+   "type": "statement",
+   "label": "The problem",
+   "title": "Too many numbers, no [[decision]]",
+   "body": "Long reports get skipped. A short page you read every week beats a big one you open once in a while."
+  },
+  {
+   "type": "numlist",
+   "title": "A sample set of [[five]]",
+   "items": [
+    {
+     "h": "Sales this week"
+    },
+    {
+     "h": "Number of orders"
+    },
+    {
+     "h": "Ad spend"
+    },
+    {
+     "h": "New enquiries"
+    },
+    {
+     "h": "Items low in stock"
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": "A sample [[week]]",
+   "rows": [
+    [
+     "Sales",
+     "$2,400"
+    ],
+    [
+     "Orders",
+     "40"
+    ],
+    [
+     "Average order",
+     "$60"
+    ],
+    [
+     "Ad spend",
+     "$300"
+    ],
+    [
+     "Ad spend as share of sales",
+     "12.5%",
+     true
+    ]
+   ],
+   "hyp": true
+  },
+  {
+   "type": "steps",
+   "title": "Make it a [[habit]]",
+   "items": [
+    {
+     "h": "Same day",
+     "p": "Pick one day and time each week."
+    },
+    {
+     "h": "Same page",
+     "p": "One sheet, same layout."
+    },
+    {
+     "h": "One decision",
+     "p": "End with one action for next week."
+    }
+   ]
+  },
+  {
+   "type": "vs",
+   "title": "Keep numbers that [[work]]",
+   "old": {
+    "tag": "Skip",
+    "mark": "•",
+    "lines": [
+     "Numbers that only look good",
+     "Numbers you never act on"
+    ]
+   },
+   "new": {
+    "tag": "Keep",
+    "mark": "✓",
+    "lines": [
+     "Numbers tied to money",
+     "Numbers you can change"
+    ]
+   }
+  },
+  {
+   "type": "check",
+   "label": "Try it this week",
+   "title": "Build your [[page]]",
+   "items": [
+    "Choose five numbers",
+    "Set the day and time",
+    "Write down last week's figures",
+    "Decide one action"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Save this [[template]].",
+   "body": "Use it for your first weekly report."
+  }
+ ],
+ "caption": "Five numbers for a one-page weekly report. 📊\n\nLong reports get skipped. A short page you read every week is more useful, as long as it ends with one decision.\n\nA sample set of five:\n✅ Sales this week\n✅ Number of orders\n✅ Ad spend\n✅ New enquiries\n✅ Items low in stock\n\nPick the numbers that fit your business, use the same day and page each week, then choose one action. All figures in the carousel are samples.\n\n💾 Save this template for your first weekly report.\n\n#BusinessManagement #WeeklyReport #KPIs #Ecommerce #OnlineStore #BusinessOperations #SmallBusinessLebanon #Lebanon #SME #Nextragency\n\nNextragency. The Extra Step to Growth."
+}

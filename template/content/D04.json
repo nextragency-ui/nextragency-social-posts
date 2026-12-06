@@ -1,0 +1,107 @@
+{
+ "id": "P04",
+ "month": "2026-12",
+ "slug": "questions-into-product-faq",
+ "pill": "E-commerce",
+ "date": "2026-12-10T16:00:00",
+ "slides": [
+  {
+   "type": "hook",
+   "label": "E-commerce",
+   "title": "Turn customer questions into a product [[FAQ]]."
+  },
+  {
+   "type": "statement",
+   "label": "The problem",
+   "title": "The same question, [[again]] and again",
+   "body": "If customers keep asking before they buy, the page is missing something. Every repeated question is an answer you can show up front."
+  },
+  {
+   "type": "steps",
+   "title": "Three [[steps]]",
+   "items": [
+    {
+     "h": "Collect",
+     "p": "Gather questions from DMs, emails and comments."
+    },
+    {
+     "h": "Rank",
+     "p": "Count which ones repeat most."
+    },
+    {
+     "h": "Answer",
+     "p": "Put short answers on the product page."
+    }
+   ]
+  },
+  {
+   "type": "grid2",
+   "title": "Questions to [[look]] for",
+   "items": [
+    {
+     "l": "S",
+     "h": "Size",
+     "p": "Will it fit?"
+    },
+    {
+     "l": "D",
+     "h": "Delivery",
+     "p": "How long, and how much?"
+    },
+    {
+     "l": "R",
+     "h": "Returns",
+     "p": "What if it is wrong?"
+    },
+    {
+     "l": "M",
+     "h": "Details",
+     "p": "What is it made of?"
+    }
+   ]
+  },
+  {
+   "type": "vs",
+   "title": "Write answers that [[help]]",
+   "old": {
+    "tag": "Vague",
+    "mark": "•",
+    "lines": [
+     "See description",
+     "Contact us"
+    ]
+   },
+   "new": {
+    "tag": "Clear",
+    "mark": "✓",
+    "lines": [
+     "Short and direct",
+     "Specific to the product"
+    ]
+   }
+  },
+  {
+   "type": "statement",
+   "label": "Nuance",
+   "title": "Keep it [[current]]",
+   "body": "A FAQ with wrong answers is worse than none. Check delivery times, sizes and return terms whenever they change."
+  },
+  {
+   "type": "check",
+   "label": "Try it this week",
+   "title": "Build your first [[FAQ]]",
+   "items": [
+    "List the last ten questions asked",
+    "Mark the ones that repeat",
+    "Write a short answer for each",
+    "Add them to one product page"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "What do customers [[ask]] most?",
+   "body": "Comment the question you answer most often."
+  }
+ ],
+ "caption": "Turn the questions customers ask into a product-page FAQ. 🛒\n\nIf people keep asking the same thing before they buy, your page is missing an answer. Each repeated question is one you can answer on the page.\n\n✅ Collect questions from DMs, emails and comments\n✅ Rank the ones that repeat\n✅ Answer them briefly on the product page\n✅ Keep the answers current\n\nCommon places to start: size, delivery, returns and product details.\n\n💬 What question do your customers ask most? Comment it below.\n\n#Ecommerce #OnlineStore #ProductPage #ConversionTips #CustomerQuestions #FAQ #SmallBusinessLebanon #Lebanon #SME #Nextragency\n\nNextragency. The Extra Step to Growth."
+}

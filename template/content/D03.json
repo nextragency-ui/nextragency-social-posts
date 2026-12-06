@@ -1,0 +1,104 @@
+{
+ "id": "P03",
+ "month": "2026-12",
+ "slug": "customers-wrote-your-ad-copy",
+ "pill": "Ads & Content",
+ "date": "2026-12-09T16:00:00",
+ "slides": [
+  {
+   "type": "hook",
+   "label": "Ads & Content",
+   "title": "Your customers already wrote your [[ad]] copy.",
+   "sub": "Look in your messages and reviews."
+  },
+  {
+   "type": "statement",
+   "label": "Why it works",
+   "title": "Real words beat [[clever]] ones",
+   "body": "Customers describe what they need in their own words. Those lines are often easier to understand than copy written at a desk."
+  },
+  {
+   "type": "cards",
+   "title": "Three places to [[collect]]",
+   "items": [
+    {
+     "icon": "chat",
+     "h": "Messages",
+     "p": "DMs and WhatsApp."
+    },
+    {
+     "icon": "user",
+     "h": "Reviews",
+     "p": "Praise and complaints."
+    },
+    {
+     "icon": "mail",
+     "h": "Comments",
+     "p": "Replies under posts."
+    }
+   ]
+  },
+  {
+   "type": "numlist",
+   "title": "Turn them into [[copy]]",
+   "items": [
+    {
+     "h": "Copy exact phrases"
+    },
+    {
+     "h": "Group: problem, wish, doubt"
+    },
+    {
+     "h": "One phrase per ad"
+    },
+    {
+     "h": "Never change the meaning"
+    }
+   ]
+  },
+  {
+   "type": "vs",
+   "title": "Same offer, [[two]] voices",
+   "old": {
+    "tag": "Written at a desk",
+    "mark": "•",
+    "lines": [
+     "Premium quality for modern living",
+     "Elevate your space"
+    ]
+   },
+   "new": {
+    "tag": "Said by a customer",
+    "mark": "✓",
+    "lines": [
+     "Will it fit my small kitchen?",
+     "Can it arrive by Friday?"
+    ]
+   },
+   "hyp": true
+  },
+  {
+   "type": "statement",
+   "label": "Nuance",
+   "title": "Never [[invent]] a quote",
+   "body": "Reuse wording only from real messages. Do not present a made-up line as a customer review, and ask before you quote someone by name."
+  },
+  {
+   "type": "check",
+   "label": "Try it today",
+   "title": "Collect [[ten]] phrases",
+   "items": [
+    "Open your last 20 messages",
+    "Copy lines that name a need",
+    "Mark the ones that repeat",
+    "Test one in your next ad"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Save this [[method]].",
+   "body": "Use it before you write your next ad."
+  }
+ ],
+ "caption": "Your customers already wrote your ad copy. 💬\n\nThe words people use when they ask, praise or complain are often clearer than anything written at a desk. Collect them, group them, and reuse the wording that repeats.\n\n✅ Copy exact phrases from messages, reviews and comments\n✅ Group them: problem, wish, doubt\n✅ Pick one phrase per ad\n✅ Never change the meaning, and never invent a quote\n\nThe examples in the carousel are hypothetical.\n\n💾 Save this method for your next ad.\n\n#MetaAds #AdCopy #Marketing #ContentMarketing #SocialMediaMarketing #OnlineStore #SmallBusinessLebanon #Lebanon #SME #Nextragency\n\nNextragency. The Extra Step to Growth."
+}
