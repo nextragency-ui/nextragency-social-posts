@@ -7,11 +7,11 @@ Mix: 4 per pillar, 16 educational + 4 business/service (05, 10, 15, 20). Same ru
 | # | Pillar | Cover hook | Takeaway | CTA | Status |
 |---|---|---|---|---|---|
 | 01 | Pricing / management | A bundle is a pricing decision, not only a discount. | Bundle jobs, profit check on sample figures | Save | SCHEDULED 7 Dec |
-| 02 | AI / automation | Lead enquiries: let AI draft the first reply, a person sends it. | Reply drafts, response-time ownership, what never to automate | Save | DRAFT |
-| 03 | Ads / content | Your customers already wrote your ad copy. | Collect real phrases from messages and reviews, reuse wording | Save | DRAFT |
-| 04 | E-commerce | Turn the questions customers ask into a product-page FAQ. | Collect, rank, answer on page | Comment | DRAFT |
-| 05 | Nextragency / services | What is an SOP, and why does it free the owner? | SOP in plain words, D service, what a first SOP covers | Contact | DRAFT |
-| 06 | Pricing / management | Five numbers for a weekly one-page report. | Pick few metrics, same day each week, one decision | Save | DRAFT |
+| 02 | AI / automation | Lead enquiries: let AI draft the first reply, a person sends it. | Reply drafts, response-time ownership, what never to automate | Save | SCHEDULED 8 Dec |
+| 03 | Ads / content | Your customers already wrote your ad copy. | Collect real phrases from messages and reviews, reuse wording | Save | SCHEDULED 9 Dec |
+| 04 | E-commerce | Turn the questions customers ask into a product-page FAQ. | Collect, rank, answer on page | Comment | SCHEDULED 10 Dec |
+| 05 | Nextragency / services | What is an SOP, and why does it free the owner? | SOP in plain words, D service, what a first SOP covers | Contact | SCHEDULED 11 Dec |
+| 06 | Pricing / management | Five numbers for a weekly one-page report. | Pick few metrics, same day each week, one decision | Save | SCHEDULED 14 Dec |
 | 07 | AI / automation | Draft your first SOP with AI, then walk it through with your team. | Record steps, AI draft, human test | Save | DRAFT |
 | 08 | Ads / content | Is your offer clear in the first line of the ad? | Who, what, why now (no invented urgency), next step | Save | DRAFT |
 | 09 | E-commerce | A ten-minute weekly stock count routine. | Top sellers, low stock, slow stock, reorder notes (sample figures) | Share | DRAFT |
