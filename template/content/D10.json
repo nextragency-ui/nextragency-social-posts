@@ -1,0 +1,116 @@
+{
+ "id": "P10",
+ "month": "2026-12",
+ "slug": "prepare-pre-audit-call",
+ "pill": "Nextragency",
+ "date": "2026-12-18T16:00:00",
+ "slides": [
+  {
+   "type": "hook",
+   "label": "Free pre-audit",
+   "title": "What to bring to your free [[pre-audit]] call.",
+   "sub": "No slides or reports needed. Rough notes help."
+  },
+  {
+   "type": "statement",
+   "label": "What it is",
+   "title": "A call and a short [[summary]]",
+   "body": "We talk about your business, then write up the main growth leaks and quick wins we see. No cost and no obligation."
+  },
+  {
+   "type": "cards",
+   "title": "Your [[channels]] and orders",
+   "items": [
+    {
+     "icon": "chat",
+     "h": "Where customers find you",
+     "p": "Social, ads, store, referrals."
+    },
+    {
+     "icon": "cart",
+     "h": "How an order moves",
+     "p": "From first message to delivery."
+    },
+    {
+     "icon": "user",
+     "h": "Who does what",
+     "p": "Including what only you do."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Your costs and your [[worry]]",
+   "items": [
+    {
+     "icon": "coins",
+     "h": "Top costs",
+     "p": "The biggest ones, roughly."
+    },
+    {
+     "icon": "box",
+     "h": "Best and slow sellers",
+     "p": "What moves, what sits."
+    },
+    {
+     "icon": "alert",
+     "h": "Biggest worry",
+     "p": "The problem you want gone."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "hyp": true,
+   "title": "Notes from a [[shop]] owner",
+   "items": [
+    {
+     "h": "Orders",
+     "p": "Arrive in DMs, copied by hand."
+    },
+    {
+     "h": "Costs",
+     "p": "Ads and delivery feel high."
+    },
+    {
+     "h": "Worry",
+     "p": "Nothing moves when I am away."
+    }
+   ]
+  },
+  {
+   "type": "vs",
+   "title": "Rough is [[fine]]",
+   "old": {
+    "tag": "You do not need",
+    "mark": "✕",
+    "lines": [
+     "Perfect numbers",
+     "A report or a plan",
+     "Passwords"
+    ]
+   },
+   "new": {
+    "tag": "It helps to have",
+    "mark": "✓",
+    "lines": [
+     "Honest estimates",
+     "Two or three examples",
+     "Your main question"
+    ]
+   }
+  },
+  {
+   "type": "statement",
+   "label": "After the call",
+   "title": "You choose the next [[step]]",
+   "body": "We may recommend a fixed-price project, followed by delivery and measurement. You decide whether to go ahead."
+  },
+  {
+   "type": "cta",
+   "title": "Ready to [[talk]]?",
+   "body": "Message us to book your free pre-audit."
+  }
+ ],
+ "caption": "What to bring to your free pre-audit call. 📋\n\nYou do not need a report. Rough, honest notes are enough to start.\n\n✅ Your channels: where customers find you\n✅ Your order flow: from message to delivery\n✅ Your top costs\n✅ Your biggest worry\n\nThe pre-audit is a call plus a short written summary of the main growth leaks and quick wins. No cost, no obligation. Please do not send passwords. The shop owner notes in the carousel are hypothetical.\n\n📩 Message us to book your free pre-audit.\n\n#BusinessGrowth #BusinessAudit #SmallBusiness #BusinessConsulting #Ecommerce #OnlineStore #SmallBusinessLebanon #Lebanon #SME #Nextragency\n\nNextragency. The Extra Step to Growth."
+}

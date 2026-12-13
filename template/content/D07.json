@@ -1,0 +1,101 @@
+{
+ "id": "P07",
+ "month": "2026-12",
+ "slug": "first-sop-with-ai",
+ "pill": "Practical AI",
+ "date": "2026-12-15T16:00:00",
+ "slides": [
+  {
+   "type": "hook",
+   "label": "Practical AI",
+   "title": "Draft your first SOP with [[AI]], then walk it through with your team.",
+   "sub": "From what you do, to a page your team can use."
+  },
+  {
+   "type": "statement",
+   "label": "The problem",
+   "title": "The blank page [[stops]] you",
+   "body": "You know how the task is done. Writing it down from nothing is the slow part, so it stays in your head."
+  },
+  {
+   "type": "numlist",
+   "title": "Record the [[real]] steps",
+   "items": [
+    {
+     "h": "Pick one repeat task",
+     "p": "One you do every week."
+    },
+    {
+     "h": "Do it and take notes",
+     "p": "Or record yourself talking."
+    },
+    {
+     "h": "Note the exceptions",
+     "p": "What goes wrong, who decides."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "hyp": true,
+   "title": "Packing an [[order]]",
+   "items": [
+    {
+     "h": "Your rough notes",
+     "p": "Check items, pack, label, message."
+    },
+    {
+     "h": "AI drafts the page",
+     "p": "Numbered steps in plain words."
+    },
+    {
+     "h": "A teammate tries it",
+     "p": "They mark where they get stuck."
+    }
+   ]
+  },
+  {
+   "type": "statement",
+   "label": "A prompt to copy",
+   "title": "Ask for [[gaps]], not guesses",
+   "body": "“Turn these notes into numbered steps. Do not add steps I did not give you. List anything that is unclear as a question.”"
+  },
+  {
+   "type": "vs",
+   "title": "The draft is not the [[SOP]]",
+   "old": {
+    "tag": "AI helps with",
+    "mark": "✓",
+    "lines": [
+     "Order and plain wording",
+     "Questions to answer"
+    ]
+   },
+   "new": {
+    "tag": "You confirm",
+    "mark": "•",
+    "lines": [
+     "Every step is true",
+     "No private data pasted in"
+    ]
+   }
+  },
+  {
+   "type": "check",
+   "label": "Walk it through",
+   "title": "Test it with your [[team]]",
+   "items": [
+    "Someone else follows the page",
+    "Watch without helping",
+    "Fix the unclear steps",
+    "Name an owner and review date"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Save this [[method]].",
+   "body": "Use it for your first one-page SOP."
+  }
+ ],
+ "caption": "Draft your first SOP with AI, then walk it through with your team. 📝\n\nThe hard part of writing a process is often the blank page. Start with the real steps, not a perfect document.\n\n✅ Pick one repeat task\n✅ Take rough notes or record yourself\n✅ Ask AI to turn them into numbered steps, and to list what is unclear instead of guessing\n✅ Let a teammate follow the page, then fix where they get stuck\n\nAI writes a draft. You confirm every step, and keep customer details and passwords out of what you paste. The packing example is hypothetical.\n\n💾 Save this method for your first SOP.\n\n#PracticalAI #SOP #Automation #BusinessOperations #Processes #Teamwork #SmallBusinessLebanon #Lebanon #SME #Nextragency\n\nNextragency. The Extra Step to Growth."
+}

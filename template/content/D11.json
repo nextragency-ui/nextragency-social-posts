@@ -1,0 +1,106 @@
+{
+ "id": "P11",
+ "month": "2026-12",
+ "slug": "what-to-delegate-first",
+ "pill": "Pricing & Management",
+ "date": "2026-12-21T16:00:00",
+ "slides": [
+  {
+   "type": "hook",
+   "label": "Management",
+   "title": "Delegation: what to [[hand over]] first.",
+   "sub": "Start small, with tasks that are safe to learn."
+  },
+  {
+   "type": "statement",
+   "label": "The problem",
+   "title": "Everything waits for [[you]]",
+   "body": "Handing over the wrong task first creates rework, and then it feels faster to do it all yourself."
+  },
+  {
+   "type": "cards",
+   "title": "Three signs of a [[good]] first task",
+   "items": [
+    {
+     "icon": "clock",
+     "h": "It repeats",
+     "p": "It comes up every week."
+    },
+    {
+     "icon": "check",
+     "h": "Low risk",
+     "p": "A mistake is easy to fix."
+    },
+    {
+     "icon": "box",
+     "h": "Can be written down",
+     "p": "Clear steps and a clear result."
+    }
+   ]
+  },
+  {
+   "type": "vs",
+   "title": "First, or [[later]]?",
+   "old": {
+    "tag": "Hand over first",
+    "mark": "✓",
+    "lines": [
+     "Packing orders",
+     "Updating stock counts",
+     "Sending order updates"
+    ]
+   },
+   "new": {
+    "tag": "Keep for now",
+    "mark": "•",
+    "lines": [
+     "Refund exceptions",
+     "Price changes",
+     "Upset customers"
+    ]
+   },
+   "hyp": true
+  },
+  {
+   "type": "numlist",
+   "title": "Hand it over in [[four]] moves",
+   "items": [
+    {
+     "h": "Write the steps on one page"
+    },
+    {
+     "h": "Show it once"
+    },
+    {
+     "h": "Watch them do it"
+    },
+    {
+     "h": "Check, then step back"
+    }
+   ]
+  },
+  {
+   "type": "statement",
+   "label": "Keep in mind",
+   "title": "Delegate the task, keep the [[follow-up]]",
+   "body": "Say what they can decide alone and when to ask you. Without that, every question still comes back."
+  },
+  {
+   "type": "check",
+   "label": "Pick one today",
+   "title": "Is this task [[ready]]?",
+   "items": [
+    "Does it repeat?",
+    "Is a mistake easy to fix?",
+    "Are the steps written?",
+    "Who will own it?"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Share this with your [[team]].",
+   "body": "Choose the first task together."
+  }
+ ],
+ "caption": "Delegation: what to hand over first. 🤝\n\nStart with tasks that repeat, carry low risk and can be written down. Keep exceptions, price changes and difficult conversations until the basics work.\n\n✅ Write the steps on one page\n✅ Show it once\n✅ Watch them do it\n✅ Check, then step back\n\nSay what they can decide alone and when to ask you. The task lists in the carousel are hypothetical; your risks may differ.\n\n📤 Share this with your team and choose the first task together.\n\n#Delegation #BusinessManagement #BusinessOperations #Leadership #Teamwork #SmallBusiness #SmallBusinessLebanon #Lebanon #SME #Nextragency\n\nNextragency. The Extra Step to Growth."
+}

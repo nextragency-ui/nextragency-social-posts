@@ -1,0 +1,95 @@
+{
+ "id": "P08",
+ "month": "2026-12",
+ "slug": "ad-first-line-offer",
+ "pill": "Marketing",
+ "date": "2026-12-16T16:00:00",
+ "slides": [
+  {
+   "type": "hook",
+   "label": "Meta ads",
+   "title": "Is your offer clear in the [[first line]] of the ad?",
+   "sub": "Who it is for, what you offer, why now, what to do."
+  },
+  {
+   "type": "statement",
+   "label": "The problem",
+   "title": "People [[scroll]] fast",
+   "body": "If the first line is a slogan, the reader has to work out what you sell. Many will not stop to do that."
+  },
+  {
+   "type": "grid2",
+   "title": "Four things to [[say]]",
+   "items": [
+    {
+     "l": "1",
+     "h": "Who",
+     "p": "The person it is for."
+    },
+    {
+     "l": "2",
+     "h": "What",
+     "p": "The product or service."
+    },
+    {
+     "l": "3",
+     "h": "Why now",
+     "p": "A real reason."
+    },
+    {
+     "l": "4",
+     "h": "Next step",
+     "p": "One thing to do."
+    }
+   ]
+  },
+  {
+   "type": "vs",
+   "title": "A bakery's [[first]] line",
+   "old": {
+    "tag": "Vague",
+    "mark": "✕",
+    "lines": [
+     "“Sweet moments start here.”"
+    ]
+   },
+   "new": {
+    "tag": "Clear",
+    "mark": "✓",
+    "lines": [
+     "“Birthday cakes to order in Beirut. Message us your date.”"
+    ]
+   },
+   "hyp": true
+  },
+  {
+   "type": "statement",
+   "label": "Why now, honestly",
+   "title": "No [[invented]] urgency",
+   "body": "Use a reason that is true: a season, an order cut-off you really keep, or a new item. Skip fake countdowns and “last chance”."
+  },
+  {
+   "type": "statement",
+   "label": "Keep it short",
+   "title": "Lead with the [[point]]",
+   "body": "Meta's Ads Guide suggests 50 to 150 characters of primary text for a Facebook Feed image ad. Put who and what first."
+  },
+  {
+   "type": "check",
+   "label": "Before you publish",
+   "title": "Read only the [[first]] line",
+   "items": [
+    "Do I know who it is for?",
+    "Do I know what is offered?",
+    "Is the reason true?",
+    "Is there one next step?"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Save this [[check]].",
+   "body": "Run it on your next ad before you pay to show it."
+  }
+ ],
+ "caption": "Is your offer clear in the first line of the ad? 👀\n\nPeople scroll fast. If the first line is only a slogan, they may never learn what you sell.\n\nTry four things:\n✅ Who it is for\n✅ What you offer\n✅ Why now, with a true reason\n✅ One next step\n\nDo not invent urgency. No fake countdowns, no “last chance” that is not true. The bakery example in the carousel is hypothetical.\n\n💾 Save this check for your next ad.\n\n#MetaAds #FacebookAds #InstagramAds #AdCopy #DigitalMarketing #Marketing #OnlineStore #SmallBusinessLebanon #Lebanon #Nextragency\n\nNextragency. The Extra Step to Growth."
+}

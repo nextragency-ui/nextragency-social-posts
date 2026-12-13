@@ -1,0 +1,108 @@
+{
+ "id": "P09",
+ "month": "2026-12",
+ "slug": "ten-minute-stock-count",
+ "pill": "E-commerce",
+ "date": "2026-12-17T16:00:00",
+ "slides": [
+  {
+   "type": "hook",
+   "label": "E-commerce",
+   "title": "A ten-minute weekly stock [[count]] routine.",
+   "sub": "A short list, checked on the same day each week."
+  },
+  {
+   "type": "statement",
+   "label": "The problem",
+   "title": "Stock surprises cost [[sales]]",
+   "body": "When the count lives in memory, you find out an item is gone when a customer asks for it."
+  },
+  {
+   "type": "numlist",
+   "title": "Count a [[short]] list",
+   "items": [
+    {
+     "h": "Top sellers",
+     "p": "Count these every week."
+    },
+    {
+     "h": "Low stock",
+     "p": "Anything near your reorder level."
+    },
+    {
+     "h": "Slow stock",
+     "p": "Items that are not moving."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "The [[ten-minute]] round",
+   "items": [
+    {
+     "h": "Count the shelf",
+     "p": "About six minutes, short list only."
+    },
+    {
+     "h": "Compare with the record",
+     "p": "About two minutes."
+    },
+    {
+     "h": "Write reorder notes",
+     "p": "About two minutes."
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "hyp": true,
+   "title": "One item, [[checked]]",
+   "rows": [
+    [
+     "Record says",
+     "24"
+    ],
+    [
+     "Shelf count",
+     "21"
+    ],
+    [
+     "Difference",
+     "3 missing"
+    ],
+    [
+     "Reorder level",
+     "25"
+    ],
+    [
+     "Action",
+     "Reorder",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "statement",
+   "label": "Keep it honest",
+   "title": "Ten minutes is a [[target]]",
+   "body": "A long catalogue takes longer. Start with your top ten items, count the rest monthly, and look into differences instead of just correcting them."
+  },
+  {
+   "type": "check",
+   "label": "This week",
+   "title": "Set up your [[list]]",
+   "items": [
+    "Pick your top items",
+    "Set a reorder level for each",
+    "Choose a day and a counter",
+    "Note every difference"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Share this [[routine]].",
+   "body": "Send it to whoever counts your stock."
+  }
+ ],
+ "caption": "A ten-minute weekly stock count routine. 📦\n\nYou do not need to count everything every week. Count the items that matter most.\n\n✅ Top sellers\n✅ Low stock\n✅ Slow stock\n✅ Reorder notes\n\nSample: the record says 24, the shelf has 21 and the reorder level is 25. Three units are unexplained, so check why, then reorder. Ten minutes is a target for a short list, not a promise. All figures are samples.\n\n📤 Share this with whoever counts your stock.\n\n#Ecommerce #InventoryManagement #StockControl #Shopify #WooCommerce #OnlineStore #SmallBusinessLebanon #Lebanon #SME #Nextragency\n\nNextragency. The Extra Step to Growth."
+}
