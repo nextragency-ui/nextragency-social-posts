@@ -12,11 +12,11 @@ Mix: 4 per pillar, 16 educational + 4 business/service (05, 10, 15, 20). Same ru
 | 04 | E-commerce | Turn the questions customers ask into a product-page FAQ. | Collect, rank, answer on page | Comment | SCHEDULED 10 Dec |
 | 05 | Nextragency / services | What is an SOP, and why does it free the owner? | SOP in plain words, D service, what a first SOP covers | Contact | SCHEDULED 11 Dec |
 | 06 | Pricing / management | Five numbers for a weekly one-page report. | Pick few metrics, same day each week, one decision | Save | SCHEDULED 14 Dec |
-| 07 | AI / automation | Draft your first SOP with AI, then walk it through with your team. | Record steps, AI draft, human test | Save | DRAFT |
-| 08 | Ads / content | Is your offer clear in the first line of the ad? | Who, what, why now (no invented urgency), next step | Save | DRAFT |
-| 09 | E-commerce | A ten-minute weekly stock count routine. | Top sellers, low stock, slow stock, reorder notes (sample figures) | Share | DRAFT |
-| 10 | Nextragency / services | What to bring to your free pre-audit call. | Channels, orders flow, top costs, biggest worry | Contact | DRAFT |
-| 11 | Pricing / management | Delegation: what to hand over first. | Repeatable, low-risk, documented tasks | Share | DRAFT |
+| 07 | AI / automation | Draft your first SOP with AI, then walk it through with your team. | Record steps, AI draft, human test | Save | SCHEDULED 15 Dec |
+| 08 | Ads / content | Is your offer clear in the first line of the ad? | Who, what, why now (no invented urgency), next step | Save | SCHEDULED 16 Dec |
+| 09 | E-commerce | A ten-minute weekly stock count routine. | Top sellers, low stock, slow stock, reorder notes (sample figures) | Share | SCHEDULED 17 Dec |
+| 10 | Nextragency / services | What to bring to your free pre-audit call. | Channels, orders flow, top costs, biggest worry | Contact | SCHEDULED 18 Dec |
+| 11 | Pricing / management | Delegation: what to hand over first. | Repeatable, low-risk, documented tasks | Share | SCHEDULED 21 Dec |
 | 12 | AI / automation | Sort incoming messages into categories before replying. | Categories, owner per category, review | Save | DRAFT |
 | 13 | Ads / content | Review your last ten posts for a pattern. | Topic, format, response; keep, drop, test | Save | DRAFT |
 | 14 | E-commerce | What customers see after they order. | Confirmation, delivery updates, contact, returns info | Comment | DRAFT |
